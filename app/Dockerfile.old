@@ -1,0 +1,14 @@
+# Usando Debian como base
+FROM debian:bookworm
+
+# Atualiza pacotes
+RUN apt update && apt install -y curl vim
+
+# Diretório de trabalho
+WORKDIR /app
+
+# Copia arquivos da aplicação para dentro do container
+COPY . /app
+
+# Comando padrão (só exemplo)
+CMD ["sleep","infinity"]
