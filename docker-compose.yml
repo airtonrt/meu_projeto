@@ -1,12 +1,9 @@
-version: "3.9"
-
 services:
   app:
-    build: ./app
+    image: meu_projeto-app
     container_name: meu_app
-    volumes:
-      - ./app:/app
-      - ./data:/data
     ports:
       - "3000:3000"
+    volumes:
+      - ./html:/usr/share/nginx/html
 
